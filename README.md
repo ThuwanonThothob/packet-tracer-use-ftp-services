@@ -20,7 +20,6 @@ File Transfer Protocol (FTP) is a commonly used application for transferring fil
 | File | `sampleFile.txt` (26 bytes) |
 | Client | PC-A, Command Prompt |
 
-![Topology](screenshots/01-topology.png)
 
 ---
 
@@ -48,7 +47,6 @@ ftp> dir                      # verify the file is now on the server
 ```
 A successful transfer ends with `[Transfer complete - 26 bytes]`.
 
-![Upload](screenshots/02-upload.png)
 
 ### Part 2: Download a file from an FTP server
 
@@ -73,7 +71,6 @@ C:\> dir                      # sampleFile_FTP.txt is now on the PC
    ftp> quit
    ```
 
-![Download and delete](screenshots/03-download-delete.png)
 
 ---
 
@@ -118,19 +115,6 @@ Other commands shown by `?`: `cd`, `help`, `passive`, `pwd`.
 - Uploading, renaming, downloading, and deleting files with `put`, `rename`, `get`, and `delete`
 - That FTP separates control (port 21) from data (port 20)
 - Verifying each transfer with `dir` on both client and server
-
-## Files
-
-```
-.
-├── README.md
-├── use-ftp-services.pka    # Packet Tracer activity file
-└── screenshots/
-    ├── 01-topology.png
-    ├── 02-upload.png
-    └── 03-download-delete.png
-```
-
 ## Source
 
 Based on the Cisco Networking Academy Packet Tracer activity *Use FTP Services*.
